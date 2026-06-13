@@ -1,0 +1,27 @@
+name: ad_signals_core
+description: 用于读取广告标识、User-Agent、包名、Bundle ID 和本机 IP 地址的 Flutter 插件。
+version: 0.0.1
+homepage: https://pub.dev/packages/ad_signals_core
+
+environment:
+  sdk: ^3.9.0
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.ad.signals.ad_signals_core
+        pluginClass: AdSignalsCorePlugin
+      ios:
+        pluginClass: AdSignalsCorePlugin
